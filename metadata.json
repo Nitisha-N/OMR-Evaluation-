@@ -1,0 +1,5 @@
+{
+  "name": "OMR Evaluation System",
+  "description": "A complete Automated OMR (Optical Mark Recognition) Evaluation & Scoring System that processes assessment sheets, scores them, and provides detailed analytics.",
+  "requestFramePermissions": []
+}
